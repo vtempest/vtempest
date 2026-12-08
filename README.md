@@ -38,17 +38,12 @@ I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 
-<br>
-
 **Contact**
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/alex-js-dev)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/vtempest)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:grokthiscontact@gmail.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=oErIXkoAAAAJ)
-
-
-[![LinkedIn](https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg)](https://www.linkedin.com/in/alex-js-dev)
 
 
 
@@ -265,3 +260,8 @@ I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work.
 | [![npm downloads](https://img.shields.io/npm/dt/ads-in-chat-answers.svg)](https://www.npmjs.com/package/ads-in-chat-answers) **ads-in-chat-answers** | [![npm downloads](https://img.shields.io/npm/dt/extract-human-name.svg)](https://www.npmjs.com/package/extract-human-name) **extract-human-name** | [![npm downloads](https://img.shields.io/npm/dt/test-google-login.svg)](https://www.npmjs.com/package/test-google-login) **test-google-login** |
 
 [![npm downloads](https://raw.githubusercontent.com/BEPb/BEPb/output/github-contribution-grid-snake-dark.svg)](https://github.com/vtempest?tab=repositories)
+
+
+[![LinkedIn](https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg)](https://www.linkedin.com/in/alex-js-dev)
+
+

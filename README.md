@@ -37,13 +37,13 @@ I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 
+### [Open Source AGI - Organization Apps](https://github.com/OpenSourceAGI) --  2 Million Total Downloads
 
 
 ---
 
 ## 🏗️**FBEST**: *Functionally Brilliant, Elegantly Simple Tools.*
 
-## [Open Source AGI - Organization Apps](https://github.com/OpenSourceAGI) --  Millions Total Downloads
 
 <p align="center">
     <a href="https://github.com/OpenSourceAGI/qwksearch-research-agent"><img  src="https://i.imgur.com/uPtrGWH.png" width="750px" /></a>

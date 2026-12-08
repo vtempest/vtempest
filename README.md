@@ -1,9 +1,12 @@
+
 ![Pac-Man contribution graph](https://raw.githubusercontent.com/karnVen/karnVen/output/pacman-contribution-graph.svg)
 
 ##  🤖 🪄 Mathemagician and Open Sourcerer · 🎨 Программист et artiste
 
 I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work. Self-taught for more than a decade, I have worked with SF Bay Area companies and startups across web, mobile, AI, product design, and research tooling. I do not just prototype interfaces or call an API. I build end-to-end systems: document ingestion, semantic search, RAG pipelines, agent tooling, APIs, interfaces, deployment infrastructure, and the feedback loops that make products better. This GitHub is an active record of that work—experiments, open-source tools, research applications, and projects built to solve real problems. Developers who code on GitHub daily deserve to be seen. Great products are made by people who investigate the problem, build the system, learn from the breakage, and return with a cleaner design.
 
+<img align="right" alt="GIF" src="https://i.imgur.com/3AspKYT.gif" width="360px"/>
+  
 **AI Agents & Research Systems**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
@@ -35,6 +38,7 @@ I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 
+<br>
 
 **Contact**
 
@@ -42,6 +46,10 @@ I'm a  **AI Full-Stack Developer** based in San Francisco and doing remote work.
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/vtempest)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:grokthiscontact@gmail.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=oErIXkoAAAAJ)
+
+
+[![LinkedIn](https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg)](https://www.linkedin.com/in/alex-js-dev)
+
 
 
 

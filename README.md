@@ -1,5 +1,4 @@
 
-![Pac-Man contribution graph](https://raw.githubusercontent.com/karnVen/karnVen/output/pacman-contribution-graph.svg)
 
 ##  🤖 🪄 Mathemagician and Open Sourcerer · 🎨 Программист et artiste
 
@@ -39,6 +38,7 @@ I am a  **AI Full-Stack Developer** over a decade in San Francisco companies and
 
 ### [Open Source AGI - Organization Apps](https://github.com/OpenSourceAGI) --  2 Million Total Downloads
 
+![Pac-Man contribution graph](https://raw.githubusercontent.com/karnVen/karnVen/output/pacman-contribution-graph.svg)
 
 ---
 

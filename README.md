@@ -42,7 +42,6 @@ I am a  **AI Full-Stack Developer** over a decade in San Francisco companies and
 
 ---
 
-## 🏗️**FBEST**: *Functionally Brilliant, Elegantly Simple Tools.*
 
 
 <p align="center">
@@ -231,6 +230,8 @@ I am a  **AI Full-Stack Developer** over a decade in San Francisco companies and
        <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/debate/debate-ai.com"><img height="24px" src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare Workers" /></a>
     <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white" alt="Claude" />  <img src="https://img.shields.io/badge/Next.js-black?logo=nextdotjs&logoColor=white" alt="Next.js" />  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?logo=shadcnui&logoColor=white" alt="shadcn/ui" /><a href="https://grab.js.org"><img src="https://img.shields.io/badge/%F0%9F%91%8F%20grab--url-beige" alt="grab.js.org" /></a>
 </p>
+
+## 🏗️**FBEST**: *Functionally Brilliant, Elegantly Simple Tools.*
 
 
 | Package | Package | Package |
